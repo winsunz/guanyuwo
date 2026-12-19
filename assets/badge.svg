@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="28" role="img" aria-label="guanyuwo.com 关于我">
+<rect width="168" height="28" rx="14" fill="#17191D"/>
+<circle cx="18" cy="14" r="7" fill="none" stroke="#315BFF" stroke-width="2.5"/>
+<circle cx="18" cy="14" r="2.2" fill="#315BFF"/>
+<text x="32" y="18.5" font-family="Inter,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#F5F4F0">guanyuwo<tspan fill="#315BFF">.</tspan> 关于我</text>
+</svg>
